@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **R-Studio Technician** for Windows.
-
-<p align="center">
-  <a href="https://rstudio.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-R-Studio%20Technician-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download R-Studio Technician">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **R Studio Technician** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[rstudio.kolmods.com](https://rstudio.kolmods.com/)** |
-| **Full URL** | `https://rstudio.kolmods.com/` |
+| **Direct link** | **[Download](https://ckcpqjctbty.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — rstudio.kolmods.com](https://rstudio.kolmods.com/)** (link above)
+1. Open **[Link](https://ckcpqjctbty.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://rstudio.kolmods.com/"><strong>⬇ Download R-Studio Technician now</strong></a></p>
-
----
 
 ## About
 
